@@ -99,7 +99,13 @@ set is ~4MB, but France is 316KB and Greece 34KB, fetched only when opened.
 React 19 · TypeScript · Vite · Tailwind 4 · d3-geo (orthographic, canvas-rendered)
 · Dexie/IndexedDB · Zustand · exifr
 
-## How it was built
+## How I built this
+
+The main choices, and why:
+
+- **Photos never leave your device.** They show where you've been, so there is no account, server or upload.
+- **No photo disappears silently.** Coastal photos fall back to the nearest region, and ones without a location go to a tray to place by hand.
+- **The US is split into states.** One trip to California shouldn't shade the whole country.
 
 Built with Claude Code.
 
