@@ -4,6 +4,8 @@ A globe of everywhere you've been. Drop in your photos, and each one is placed b
 the GPS coordinates stored in its metadata — shading in the country (or US state)
 it was taken in, and gathering itself into that place's page of memories.
 
+![Travel Pin with a few sample countries shaded in](docs/screenshot.png)
+
 Everything stays on your machine. Photos are held in IndexedDB and never uploaded;
 there is no backend, no account, and no API key.
 
@@ -96,3 +98,11 @@ set is ~4MB, but France is 316KB and Greece 34KB, fetched only when opened.
 
 React 19 · TypeScript · Vite · Tailwind 4 · d3-geo (orthographic, canvas-rendered)
 · Dexie/IndexedDB · Zustand · exifr
+
+## How it was built
+
+Built with Claude Code.
+
+## License
+
+[MIT](LICENSE)
